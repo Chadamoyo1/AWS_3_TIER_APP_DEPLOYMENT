@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head><title>Scan Done</title></head>
+<body>
+    <h1>Scan Complete</h1>
+    <p>Report ready: <a href="{{ url_for('download', report_name=report_name) }}">Download</a></p>
+    <p><a href="{{ url_for('index') }}">Scan Another</a></p>
+</body>
+</html>

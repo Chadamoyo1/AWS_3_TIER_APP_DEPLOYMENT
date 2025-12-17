@@ -1,0 +1,27 @@
+.env
+node_modules/
+.env
+.vscode/
+*.log
+# Terraform local state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform variable files (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+
+terraform.tfstate
+terraform.tfstate.backup
+
+# python
+/venv
+
+#build artifacts
+dist/

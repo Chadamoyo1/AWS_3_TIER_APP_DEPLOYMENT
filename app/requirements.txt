@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+gunicorn
+PyMySQL
+python-dotenv
+python-owasp-zap-v2.4
+requests
+SQLAlchemy
+boto3
